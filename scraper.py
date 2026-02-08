@@ -13,7 +13,7 @@ class PriceScraper:
 
     def __enter__(self):
         self.playwright = sync_playwright().start()
-        self.browser = self.playwright.chromium.launch(headless=False)
+        self.browser = self.playwright.chromium.launch(headless=True)
         return self
 
     def __exit__(self, exc_type, exc_val, exc_tb):
